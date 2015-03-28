@@ -13,7 +13,7 @@ At current stage, major functions that are already implemented for the user are:
 
 More functionality are expected from users to implement for their individual requirements, as the option to develop additional functionality is provided.
 
-#** Architecture **
+ #  **Architecture**
 The project consists of the following components in three tier structure:
 * a) A graphical user interface 
 * b) A Central Processing Unit (High Level board)
@@ -23,7 +23,7 @@ The graphical user interface will enable the user to accurately drive the vehicl
 The central processing unit (High Level board) takes commands from client layer and collects specific data from the hardware controller layer. The main task for this layer is to integrate all the information and run some decision algorithms to respond to user commands based on processed information, also, image processing on the images taken by the on-board camera.
 The hardware controller layer's major focus is on the task of responding to instructions passed from the processing unit, driving the motors and utilizing the various sensors. No heavy processes are expected on this layer.
 
- # **Instantiates**
+#  **Instantiates**
 To proof the concept of our platform, several sets of robot were built, debugged, and maintained utilizing the project structure.
 The earliest version of the prototype was a 4*4 drive vehicle with merely basic control. This early version proofs the feasibility of the concept for the project. Though based on relatively simple components, the performance was quite satisfactory. 
 After detailed analysis for the primitive version, we upgraded prototype and established a stable version, using modularized components, meanwhile the source code was refactored to be more structural. 
