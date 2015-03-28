@@ -19,6 +19,7 @@ The project consists of the following components in three tier structure:
 * b) A Central Processing Unit (High Level board)
 * c) A Micro-controller Unit (Low Level board)
 ![structure](https://cloud.githubusercontent.com/assets/6660076/6880670/45c98364-d53e-11e4-8c8d-3bc3a4acc3e0.png)
+
 The graphical user interface will enable the user to accurately drive the vehicle. There shall be multiple different graphical user interfaces (an Android version and a java desktop version for now), which will be offering similar functionality to the user: receives commands from the user, sends them to the processing units, while also receiving data from it and providing real-time feedback to the user.
 ![Java GUI](https://cloud.githubusercontent.com/assets/6660076/6880687/56243956-d53f-11e4-8213-25072f63bff6.png)
 ![Android client](https://cloud.githubusercontent.com/assets/6660076/6880668/0f5d64da-d53e-11e4-81a9-784c951ef8cc.jpg)
