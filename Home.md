@@ -13,7 +13,7 @@ At current stage, major functions that are already implemented for the user are:
 
 More functionality are expected from users to implement for their individual requirements, as the option to develop additional functionality is provided.
 
- #  **Architecture**
+# **Architecture**
 The project consists of the following components in three tier structure:
 * a) A graphical user interface 
 * b) A Central Processing Unit (High Level board)
